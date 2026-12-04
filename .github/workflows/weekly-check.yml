@@ -2,8 +2,8 @@ name: BJTU Weekly Homework & Lab Check
 
 on:
   schedule:
-    # Every Friday at 20:00 Asia/Shanghai (12:00 UTC)
-    - cron: '0 12 * * 5'
+    # Every Friday at 20:07 Asia/Shanghai (12:07 UTC) — offset from :00 to avoid GitHub cron peak drops
+    - cron: '7 12 * * 5'
   workflow_dispatch:
     inputs:
       dry_run:
