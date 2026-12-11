@@ -2,8 +2,8 @@ name: BJTU Weekly Homework & Lab Check
 
 on:
   schedule:
-    # Every Friday at 20:07 Asia/Shanghai (12:07 UTC) — offset from :00 to avoid GitHub cron peak drops
-    - cron: '7 12 * * 5'
+    # Every Friday at 19:37 Asia/Shanghai (11:37 UTC) — off-peak minute away from :00-:15 UTC top-of-hour drops
+    - cron: '37 11 * * 5'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -23,10 +23,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
